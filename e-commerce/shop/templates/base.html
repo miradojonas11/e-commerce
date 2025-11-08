@@ -22,5 +22,11 @@
     {% block content %}
     {% endblock %}
 
+{% if user.cart %}
+<p>
+<a href ="{% url 'cart' %}">Voir le panier({{user.cart.orders.count}})</a>
+</p>
+{% endif %}
+
 </body>
 </html>
